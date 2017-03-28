@@ -10,7 +10,7 @@ Folgende Vorraussetzungen sind für das anythingSlider Plugin notwendig:
 - Aktiviertes Javascript im Browser
 
 ## Download
-[anythingSlider_v1.1.2014-04-04.zip](https://github.com/devmount-mozilo/anythingSlider/archive/master.zip) [325.06 KB]
+[anythingSlider-master.zip](https://github.com/devmount-mozilo/anythingSlider/archive/master.zip) [~242 KB]
 
 ## Installation
 
